@@ -168,7 +168,7 @@ If you use nullcal in your research, please cite the methods paper:
 ```bibtex
 @misc{wong2025bayesiancalibrationgravitationalwavedetectors,
       title={Bayesian Calibration of Gravitational-Wave Detectors Using Null Streams Without Waveform Assumptions},
-      author={Isaac C. F. Wong and Francesco Cireddu and Milan Wils and Tom Colemont and Harsh Narola and Chris Van Den Broeck and Tjonnie G. F. Li},
+      author={Wong, Isaac C. F. and Cireddu, Francesco and Wils, Milan and Colemont, Tom and Narola, Harsh and Van Den Broeck, Chris and Li, Tjonnie G. F.},
       year={2025},
       eprint={2510.06327},
       archivePrefix={arXiv},
