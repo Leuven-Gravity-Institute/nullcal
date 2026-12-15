@@ -7,7 +7,7 @@
 [![Python Versions](https://img.shields.io/pypi/pyversions/nullcal)](https://pypi.org/project/nullcal/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
-[![DOI](https://zenodo.org/badge/ID.svg)](https://doi.org/DOI)
+[![DOI](https://zenodo.org/badge/github/1132860791.svg)](https://doi.org/10.5281/zenodo.21783522)
 
 A Python package for constraining calibration errors of a closed-geometry
 network of gravitational-wave detectors. It provides the null stream formalism
@@ -160,6 +160,29 @@ Run the test suite:
 ```bash
 uv run pytest
 ```
+
+## Citation
+
+If you use nullcal in your research, please cite the methods paper:
+
+```bibtex
+@misc{wong2025bayesiancalibrationgravitationalwavedetectors,
+      title={Bayesian Calibration of Gravitational-Wave Detectors Using Null Streams Without Waveform Assumptions},
+      author={Wong, Isaac C. F. and Cireddu, Francesco and Wils, Milan and Colemont, Tom and Narola, Harsh and Van Den Broeck, Chris and Li, Tjonnie G. F.},
+      year={2025},
+      eprint={2510.06327},
+      archivePrefix={arXiv},
+      primaryClass={gr-qc},
+      url={https://arxiv.org/abs/2510.06327},
+}
+```
+
+Please also cite the specific version of nullcal you used. Each release is
+archived on Zenodo with its own DOI: open the
+[nullcal Zenodo record](https://doi.org/10.5281/zenodo.21783522), select your
+version under "Versions", and use the DOI and citation shown for that version.
+The DOI [10.5281/zenodo.21783522](https://doi.org/10.5281/zenodo.21783522)
+refers to all versions and always resolves to the latest release.
 
 ## License
 
