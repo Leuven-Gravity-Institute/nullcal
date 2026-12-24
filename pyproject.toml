@@ -54,7 +54,7 @@ Tracker = "https://github.com/Leuven-Gravity-Institute/nullcal/issues"
 [dependency-groups]
 dev = [
   "ruff>=0.17.8",
-  "prek>=0.6.1",
+  "prek>=0.6.2",
   "pytest-github-actions-annotate-failures>=0.4.3",
   "pytest-cov>=7.1.0",
   "pytest-mock>=3.17.0",
